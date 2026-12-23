@@ -46,3 +46,5 @@ application-prod.yml
 .DS_Store
 structure.txt
 repomix-output.xml
+
+*.pem
